@@ -60,7 +60,8 @@ body.royal-mode #mobile-menu {
 }
 
 body.royal-mode #tentang,
-body.royal-mode #tugas {
+body.royal-mode #tugas,
+body.royal-mode #kantor {
   background: linear-gradient(145deg, #0b1940 0%, #10285a 55%, #111d3e 100%) !important;
 }
 
@@ -97,6 +98,7 @@ body.royal-mode footer {
 
 /* Bingkai kartu menjadi seperti panel istana */
 body.royal-mode #tentang .grid.grid-cols-2 > div,
+body.royal-mode #kantor article,
 body.royal-mode #profil .bg-white,
 body.royal-mode #tugas .reveal.group,
 body.royal-mode #sosial-media .bg-white\/10,
@@ -129,7 +131,8 @@ body.royal-mode h3,
 body.royal-mode h4,
 body.royal-mode #tentang h2 span,
 body.royal-mode #profil h2 span,
-body.royal-mode #tugas h2 span {
+body.royal-mode #tugas h2 span,
+body.royal-mode #kantor h2 span {
   color: var(--royal-gold-bright) !important;
 }
 
@@ -214,14 +217,16 @@ body.royal-mode .royal-toggle svg {
 
 body.royal-mode #tugas .reveal.group,
 body.royal-mode #profil .bg-white,
-body.royal-mode #tentang .grid.grid-cols-2 > div {
+body.royal-mode #tentang .grid.grid-cols-2 > div,
+body.royal-mode #kantor article {
   position: relative;
   overflow: hidden;
 }
 
 body.royal-mode #tugas .reveal.group::after,
 body.royal-mode #profil .bg-white::after,
-body.royal-mode #tentang .grid.grid-cols-2 > div::after {
+body.royal-mode #tentang .grid.grid-cols-2 > div::after,
+body.royal-mode #kantor article::after {
   content: "";
   position: absolute;
   inset: 0 auto auto 12%;
